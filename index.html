@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Captain File</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0a1f44, #132f63, #1c3d7a);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* shield glow circle */
+.shield {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 30px auto;
+    background: radial-gradient(circle, #fff 10%, #c00 30%, #c00 45%, #fff 50%, #00f 65%);
+    box-shadow: 0 0 25px rgba(255,255,255,0.4);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {transform: scale(1);}
+    50% {transform: scale(1.05);}
+    100% {transform: scale(1);}
+}
+
+/* heading */
+h1 {
+    color: #ff4d4d;
+}
+
+/* profile box */
+.box {
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+}
+
+/* button */
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #ff4d4d;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* hidden message */
+#finalMessage {
+    display: none;
+    margin-top: 30px;
+    padding: 20px;
+    background: white;
+    color: #333;
+    border-radius: 10px;
+    animation: fadeIn 1.5s forwards;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="shield"></div>
+
+<h1>Avengers Confidential File</h1>
+
+<div class="box">
+<p><strong>Code Name:</strong> Captain (but mine 💗)</p>
+<p><strong>Special Ability:</strong> Makes my worst days better</p>
+<p><strong>Strength Level:</strong> Emotionally stronger than he admits</p>
+<p><strong>Defense:</strong> Protects my peace like a shield 🛡️</p>
+<p><strong>Weakness:</strong> Me (obviously)</p>
+<p><strong>Status:</strong> Irreplaceable</p>
+</div>
+
+<button onclick="showMessage()">Access Final File</button>
+
+<div id="finalMessage">
+<p>
+Even Captain America needed a shield…  
+but I found mine in you 🛡️<br><br>
+
+You’re not just my favorite person,  
+you’re my safest place, my calm, my chaos, everything in between 💗<br><br>
+
+Before you turn 24…  
+just know this—  
+I’d still choose you, every single time.<br><br>
+
+Happy Birthday darling 💟
+</p>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("finalMessage").style.display = "block";
+}
+</script>
+
+</body>
+</html>
